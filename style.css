@@ -1,0 +1,246 @@
+*{
+	margin: 4px;
+	padding: 4px;
+	box-sizing: border-box;
+}
+
+
+html{
+	scroll-behavior: smooth;
+}
+
+body{
+	background-color: #F5E6D3; /* cream */
+}
+
+/* LOGO */
+.halamanlogo{
+	font-family: Trebuchet MS;
+	color: #F5E6D3; /* cream */
+	display: flex;
+	align-items: center;
+}
+
+.halamanlogo img{
+	width: 200px;
+	height: 100px;
+}
+
+/* NAVIGATION */
+nav ul{
+	display: flex;
+	list-style: none;
+	gap: 3px;
+	font-family: Trebuchet MS;
+	font-size: 15px;
+
+}
+
+nav ul li a{
+	text-decoration: none;
+	color: #F5E6D3; /* cream */
+}
+
+nav ul li a:hover{
+	color: #C9B28A; /* soft gold */
+}
+
+/* HEADER */
+.layout-header{
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	background-color:  #0E3B2E; /* hijau tua */
+	position: sticky;
+	top: 0;
+	z-index: 9999;
+}
+
+/* SLIDE IMAGE SECTION */
+.halamansatu{
+
+	width: 100%;
+	height: 350px;
+	animation: slide 12s infinite;
+
+}
+	
+@keyframes slide{
+	0%{
+		background-image: url("gambar1.jpg");
+	}
+	33%{
+		background-image: url("gambar2.jpg");
+	}
+	70%{
+		background-image: url("gambar3.jpg");
+	}
+	100%{
+		background-image: url("gambar4.jpg");
+	}
+	
+}
+
+/* ABOUT US SECTION */
+.halamandua{
+	width: 100%;
+	height: 680px;
+	display: flex;
+	align-items: center;
+}
+
+.halamandua .page1{
+	width: 50%;
+	height: 440px;
+	padding: 100px 10px;
+	box-sizing: border-box;
+	
+}
+
+.halamandua .page2 img{
+	width: 550px;
+	height: 400px;
+
+}
+
+.halamandua .page1 p{
+	font-family: "Trebuchet MS, sans-serif";
+	font-size: 25px;
+	color: #7B1E26; /* maroon */
+	text-align: justify;
+}
+
+/* OUR PRODUCTS SECTION */
+.halamantiga{
+	width: 100%;
+	padding: 50px 0;
+}
+
+.product-container {
+    width: 100%;
+    padding: 40px 20px;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(2, auto);
+    gap: 25px;
+    justify-items: center;
+}
+
+.product-card {
+    width: 210px;
+    background-color:#7B1E26; /* maroon */
+    padding: 12px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    text-align: center;
+    font-family: Trebuchet MS;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    z-index: 1;
+}
+
+.product-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.product-card h3 {
+    color: #F5E6D3; /* cream */
+    margin: 10px 0 5px;
+    font-size: 17px;
+}
+
+.product-card p {
+    margin: 3px 0;
+    font-size: 14px;
+    color: #F5E6D3; /* cream */
+}
+
+/* HOVER ZOOM */
+.product-card:hover {
+    transform: scale(1.08);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+    cursor: pointer;
+    z-index: 10;
+}
+
+/* MEDIA */* BUY NOW 
+.halamanempat{
+	width: 100%;
+	height: 780px;
+	background-color: #4B2E18; /* coklat tua */
+	display: flex;
+	align-items: center;
+}
+
+.buy-container {
+    margin: auto;
+    padding: 30px;
+    background-color: #4B2E18; /* coklat tua */
+    border-radius: 15px;
+    color: #F5E6D3;
+    font-family: Trebuchet MS;
+ 
+}
+
+.buy-container input, .buy-container select {
+    width: 100%;
+    padding: 8px;
+    border-radius: 8px;
+    border: none;
+    margin-bottom: 10px;
+}
+
+.buy-container button {
+    width: 100%;
+    padding: 10px;
+    background-color: #C9B28A;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.buy-container button:hover {
+    background-color: #F5E6D3;
+    cursor: pointer;
+}
+
+}
+
+nav ul li a{
+	text-decoration: none;
+	color: #F5E6D3; /* cream */
+}
+
+/ FOOTER SECTION */
+.halamanlima{
+    width: 100%;
+    padding: 25px 0;
+    font-family: Trebuchet MS;
+}
+
+.footer-container {
+    width: 100%;
+    text-align: center;
+}
+
+.footer-social img {
+    width: 40px;
+    height: 40px;
+    margin: 0 10px;
+    filter: brightness(90%);
+    transition: transform 0.3s ease;
+}
+
+.footer-social img:hover {
+    transform: scale(1.15);
+    cursor: pointer;
+}
+
+.footer-info p {
+    margin: 5px 0;
+    font-size: 15px;
+}
+
